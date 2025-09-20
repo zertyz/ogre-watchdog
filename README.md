@@ -2,7 +2,7 @@
 
 Portable watchdog for Rust applications / services that run a lot of tiny units of work and must fail fast if code wedges.
 
-Design target: event-driven systems (kHz workloads, sub-ms units) where subprocess isolation is too costly but rare hangs must not wedge the whole service.
+Design target: event-driven systems (kHz workloads, sub-ms units) where subprocess isolation is too costly but rare hangs must not wedge the whole service or scheduled job.
 
 ## Activation sequence
 
